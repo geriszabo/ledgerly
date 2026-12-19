@@ -5,7 +5,7 @@ const fastify = Fastify({
 });
 
 fastify.get("/health", function(request, reply) {
-  reply.send({status: "OK"})
+  reply.send({status: "ok"})
 })
 
 fastify.listen({port: 3000}, function(err, address) {
