@@ -12,3 +12,6 @@ build/
 
 # OS files
 .DS_Store
+
+# Vitest reports and artifacts
+.vitest/
